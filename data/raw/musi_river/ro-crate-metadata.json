@@ -1,0 +1,378 @@
+{
+"@context": "https://w3id.org/ro/crate/1.2/context",
+"@graph": [
+{
+"@type": "CreativeWork",
+"@id": "ro-crate-metadata.json",
+"conformsTo": { "@id": "https://w3id.org/ro/crate/1.2" },
+"about": { "@id": "https://catalogue.ceh.ac.uk/id/42e992f7-67b1-44dd-90de-f5990269b00e" }
+},
+{
+"@type":"Dataset",
+"name":"Water quality measurements and antimicrobial resistance in the Musi River, Hyderabad, India, 2022-2023",
+"@id": "https://catalogue.ceh.ac.uk/id/42e992f7-67b1-44dd-90de-f5990269b00e",
+"identifier": {"@id": "https://doi.org/10.5285/42e992f7-67b1-44dd-90de-f5990269b00e"},
+"citation":"Sonkar, V., Kashyap, A., Pallares-Vega, R., Sasidharan, S.S., Modi, A., Uluseker, C., Chandrakalabai Jambu, S., Mohapatra, P.K., Larsen, J., Graham, D.W., Thatikonda, S., Kreft, J. (2026). Water quality measurements and antimicrobial resistance in the Musi River, Hyderabad, India, 2022-2023. NERC EDS Environmental Information Data Centre. (Dataset). https://doi.org/10.5285/42e992f7-67b1-44dd-90de-f5990269b00e",
+"hasPart": [
+{"@id":
+"data/musi_river_dataframe.txt"
+} ,
+{"@id":
+"supporting-documents/musi_river_lod_loq_calculations.txt"
+} ,
+{"@id":
+"supporting-documents/musi_river_notes.txt"
+} ,
+{"@id":
+"supporting-documents/musi_river_units.txt"
+} ,
+{"@id":
+"supporting-documents/supporting_document.docx"
+} ],
+"description":"The data comprises all standard water quality parameters (including chemical oxygen demand, pH, dissolved oxygen, total dissolved solids), viable counts of heterotrophic bacteria and resistant bacteria and Escherichia coli, qPCR measured concentrations of 7 antibiotic resistance genes, 1 mobile genetic element gene, an E. coli specific gene and 16S rDNA. Samples were taken from the Musi river, upstream, within the city of Hyderabad, India, and downstream of the city, during the wet season of 2022 and the dry season of 2023. The Musi catchment is both rural and urban, including many residential communities, hospitals and factories. Downstream of the city, land use includes agriculture and aquaculture, with less human impact than within the city stretch. Sampling sites were chosen to contrast upstream water conditions with sites in the city and downstream. Both water and sediment grab samples were collected by a team from the Indian Institute of Technology Hyderabad. The data was collected to study the sources and fate of pollution with antimicrobial resistance.",
+"isAccessibleForFree": true,
+"datePublished":"2026-03-25",
+"keywords": [
+"antibiotic resistance"
+,
+"Antibiotic resistance genes"
+,
+"Antibiotic resistant bacteria"
+,
+"antimicrobial resistance"
+,
+"Hyderabad"
+,
+"Pollution"
+,
+"River"
+,
+"Urban"
+,
+"Wastewater"
+,
+"Water quality"
+,
+{"@type": "DefinedTerm","@id": "http://onto.nerc.ac.uk/CEHMD/topic/15","name": "Pollution" }
+,
+{"@type": "DefinedTerm","@id": "http://onto.nerc.ac.uk/CEHMD/topic/16","name": "Water quality" }
+,
+{"@type": "DefinedTerm","@id": "http://onto.nerc.ac.uk/CEHMD/topic/5","name": "Environmental risk" }
+,
+{"@type": "DefinedTerm","@id": "http://onto.nerc.ac.uk/CEHMD/topic/7","name": "Environmental survey" }
+],
+"creator": [
+{"@id": "https://orcid.org/0000-0002-1011-1164"},
+{"@id": "https://orcid.org/0009-0009-4060-7409"},
+{"@id": "https://orcid.org/0000-0002-2960-9368"},
+{"@id": "https://orcid.org/0009-0008-4349-5871"},
+{"@id": "https://orcid.org/0000-0003-4667-4839"},
+{"@id": "https://orcid.org/0000-0001-9828-0458"},
+{"@id": "https://orcid.org/0000-0002-3297-3486"},
+{"@id": "#creator7"},
+{"@id": "https://orcid.org/0000-0002-0650-7369"},
+{"@id": "https://orcid.org/0000-0002-9753-496X"},
+{"@id": "https://orcid.org/0000-0003-2973-2224"},
+{"@id": "https://orcid.org/0000-0002-2351-224X"}
+],
+"temporalCoverage":[
+"2022-08-18/2022-08-19",
+"2023-03-11/2023-03-12" ],
+"spatialCoverage": [ {"@id": "#bbox0"}],
+"funding": [ {"@id": "https://gtr.ukri.org/projects?ref=NE%2FT013222%2F1"}
+,
+{"@id": "#fund1"}
+,
+{"@id": "#fund2"}
+],
+"license": {"@id": "https://spdx.org/licenses/OGL-UK-3.0"},
+"distribution": [ {"@id": "#distribution0"}],
+"publisher":{"@id":"https://ror.org/04xw4m193"},
+"provider" : {"@id":"https://ror.org/04xw4m193"},
+"includedInDataCatalog":{ "@id": "#eidc-dataCatalogue"}
+},
+{
+"@id": "#eidc-dataCatalogue",
+"@type":"DataCatalog",
+"name":"Environmental Information Data Centre",
+"alternateName":"EIDC",
+"url":"https://catalogue.ceh.ac.uk/eidc/documents"
+},
+{
+"@id": "https://ror.org/04xw4m193",
+"@type":"Organization",
+"name":"NERC EDS Environmental Information Data Centre",
+"email": "info@eidc.ac.uk"
+}
+,{
+"@id": "https://spdx.org/licenses/OGL-UK-3.0",
+"@type": "CreativeWork",
+"name": "Open Government Licence v3",
+"alternateName":"OGL-UK-3.0",
+"sameAs": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}
+,{
+"@id": "https://doi.org/10.5285/42e992f7-67b1-44dd-90de-f5990269b00e",
+"@type":"PropertyValue",
+"propertyID": "https://registry.identifiers.org/registry/doi",
+"value": "10.5285/42e992f7-67b1-44dd-90de-f5990269b00e",
+"url": "https://doi.org/10.5285/42e992f7-67b1-44dd-90de-f5990269b00e"
+}
+, {
+"@id": "#bbox0",
+"@type":"Place",
+"geo": {
+"@id": "#geoshape0"
+}
+},
+{
+"@id": "#geoshape0",
+"@type": "GeoShape",
+"box":"78.3 17.2, 79.5 17.4"
+}
+,
+{
+"@id": "https://orcid.org/0000-0002-1011-1164",
+"@type": "Person",
+"name": "Sonkar, V."
+, "familyName": "Sonkar"
+, "givenName": "Vikas"
+,"email": "ce21resch01007@iith.ac.in"
+,"affiliation":{
+"@type":"Organization",
+"name":"Indian Institute of Technology Hyderabad, India"
+}
+},
+{
+"@id": "https://orcid.org/0009-0009-4060-7409",
+"@type": "Person",
+"name": "Kashyap, A."
+, "familyName": "Kashyap"
+, "givenName": "Arun"
+,"email": "ce21resch01009@iith.ac.in"
+,"affiliation":{
+"@type":"Organization",
+"name":"Indian Institute of Technology, Hyderabad, India"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-2960-9368",
+"@type": "Person",
+"name": "Pallares-Vega, R."
+, "familyName": "Pallares-Vega"
+, "givenName": "Rebeca"
+,"email": "rebecapallaresvega@gmail.com"
+,"affiliation":{
+"@type":"Organization",
+"name":"Newcastle University"
+}
+},
+{
+"@id": "https://orcid.org/0009-0008-4349-5871",
+"@type": "Person",
+"name": "Sasidharan, S.S."
+, "familyName": "Sasidharan"
+, "givenName": "Sai Sugitha"
+,"email": "saisugithas@gmail.com"
+,"affiliation":{
+"@type":"Organization",
+"name":"Indian Institute of Technology, Hyderabad, India"
+}
+},
+{
+"@id": "https://orcid.org/0000-0003-4667-4839",
+"@type": "Person",
+"name": "Modi, A."
+, "familyName": "Modi"
+, "givenName": "Ankit"
+,"email": "ankit.mbm.civil@gmail.com"
+,"affiliation":{
+"@type":"Organization",
+"name":"Indian Institute of Technology Gandhinagar, India"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-9828-0458",
+"@type": "Person",
+"name": "Uluseker, C."
+, "familyName": "Uluseker"
+, "givenName": "Cansu"
+,"email": "ulusekercansu@gmail.com"
+,"affiliation":{
+"@type":"Organization",
+"name":"University of Birmingham"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-3297-3486",
+"@type": "Person",
+"name": "Chandrakalabai Jambu, S."
+, "familyName": "Chandrakalabai Jambu"
+, "givenName": "Sangeetha"
+,"email": "sangeetha.cj@ce.iith.ac.in"
+,"affiliation":{
+"@type":"Organization",
+"name":"Indian Institute of Technology Hyderabad, India"
+}
+},
+{
+"@id": "#creator7",
+"@type": "Person",
+"name": "Mohapatra, P.K."
+, "familyName": "Mohapatra"
+, "givenName": "Pranab Kumar"
+,"email": "pranabm@iitgn.ac.in"
+,"affiliation":{
+"@type":"Organization",
+"name":"Indian Institute of Technology Gandhinagar, India"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-0650-7369",
+"@type": "Person",
+"name": "Larsen, J."
+, "familyName": "Larsen"
+, "givenName": "Joshua"
+,"email": "J.Larsen@bham.ac.uk"
+,"affiliation":{
+"@type":"Organization",
+"name":"University of Birmingham"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-9753-496X",
+"@type": "Person",
+"name": "Graham, D.W."
+, "familyName": "Graham"
+, "givenName": "David W"
+,"email": "David.Graham@newcastle.ac.uk"
+,"affiliation":{
+"@type":"Organization",
+"name":"Newcastle University"
+}
+},
+{
+"@id": "https://orcid.org/0000-0003-2973-2224",
+"@type": "Person",
+"name": "Thatikonda, S."
+, "familyName": "Thatikonda"
+, "givenName": "Shashidhar"
+,"email": "shashidhar@ce.iith.ac.in"
+,"affiliation":{
+"@type":"Organization",
+"name":"Indian Institute of Technology Hyderabad, India"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-2351-224X",
+"@type": "Person",
+"name": "Kreft, J."
+, "familyName": "Kreft"
+, "givenName": "Jan-Ulrich"
+,"email": "j.kreft@bham.ac.uk"
+,"affiliation":{
+"@type":"Organization",
+"name":"University of Birmingham"
+}
+}
+, {
+"@id": "https://gtr.ukri.org/projects?ref=NE%2FT013222%2F1",
+"@type": "MonetaryGrant"
+,"name": "AMRflows: antimicrobials and resistance from manufacturing flows to people: joined up experiments, mathematical modelling and risk analysis"
+,"identifier": "NE/T013222/1"
+,"funder": {"@id": "https://ror.org/02b5d8509"}
+}
+,{
+"@id": "https://ror.org/02b5d8509",
+"@type": "Organization"
+,"name": "Natural Environment Research Council"
+}
+,
+{
+"@id": "#fund1",
+"@type": "MonetaryGrant"
+,"name": "Junior Research Fellowship for Vikas Sonkar"
+,"identifier": "F.82-1/2018 (SA-III)"
+,"funder": {"@id": "#funderOrg1"}
+}
+,{
+"@id": "#funderOrg1",
+"@type": "Organization"
+,"name": "University Grant Commission (UGC), India"
+}
+,
+{
+"@id": "#fund2",
+"@type": "MonetaryGrant"
+,"name": "AMRflows"
+,"identifier": "BT/IN/Indo-UK/AMR-Env/03/ST/2020-21"
+,"funder": {"@id": "https://ror.org/03tjsyq23"}
+}
+,{
+"@id": "https://ror.org/03tjsyq23",
+"@type": "Organization"
+,"name": "Department of Biotechnology (DBT), India"
+}
+, {
+"@id":
+"data/musi_river_dataframe.txt"
+,"name": "musi_river_dataframe.txt","@type": "File"
+,"encodingFormat": "text/plain"
+,"sha256": "718e0af8592f249bd0c221b6af24c356a1229e539537095865cc2ad7f3e31141"
+,"lastModified": "2026-03-25T09:49:03"
+,"bytes": 11689
+,"contentUrl": "data/musi_river_dataframe.txt"
+}
+, {
+"@id":
+"supporting-documents/musi_river_lod_loq_calculations.txt"
+,"name": "musi_river_lod_loq_calculations.txt","@type": "File"
+,"encodingFormat": "text/plain"
+,"sha256": "a6c9a80696d0cc5d8434e7b1d14c67175e0169af1638885129c6137b4c985f3c"
+,"lastModified": "2026-03-25T12:10:38"
+,"bytes": 2888
+,"contentUrl": "supporting-documents/musi_river_lod_loq_calculations.txt"
+}
+, {
+"@id":
+"supporting-documents/musi_river_notes.txt"
+,"name": "musi_river_notes.txt","@type": "File"
+,"encodingFormat": "text/plain"
+,"sha256": "6bb379b9e82e2b8f23f2c186ff34e98cf7b5a38a62725fb69c5d9d700a1665be"
+,"lastModified": "2026-03-25T12:09:25"
+,"bytes": 1651
+,"contentUrl": "supporting-documents/musi_river_notes.txt"
+}
+, {
+"@id":
+"supporting-documents/musi_river_units.txt"
+,"name": "musi_river_units.txt","@type": "File"
+,"encodingFormat": "text/plain"
+,"sha256": "8de29540b8517f19064e634aeb5aa6a3c704e6825043a45c3cce79f91d236cf8"
+,"lastModified": "2026-03-25T12:10:29"
+,"bytes": 3375
+,"contentUrl": "supporting-documents/musi_river_units.txt"
+}
+, {
+"@id":
+"supporting-documents/supporting_document.docx"
+,"name": "supporting_document.docx","@type": "File"
+,"sha256": "7531c854676cdd42721050464ed543820d8b907cb9aa8137178ef54671f0bf08"
+,"lastModified": "2026-03-25T09:48:53"
+,"bytes": 20484
+,"contentUrl": "supporting-documents/supporting_document.docx"
+}
+, {
+"@id": "#distribution0",
+"@type":"DataDownload",
+"contentUrl":"https://data-package.ceh.ac.uk/data/42e992f7-67b1-44dd-90de-f5990269b00e"
+,"encodingFormat":"application/zip"
+}
+, {
+"@id": "https://ror.org/03angcq70",
+"@type": "Organization",
+"name": "University of Birmingham",
+"identifier": "https://ror.org/03angcq70"
+}
+]
+}
