@@ -2,8 +2,8 @@
 
 ## Phase Status
 
-**Status:** Step 1 Complete  
-**Phase:** 2, Data Preparation  
+**Status:** Step 1 Complete
+**Phase:** 2, Data Preparation
 **Primary notebook:** `notebooks/phase_02_data_preparation/01_feature_matrix_creation.ipynb`
 
 ---
