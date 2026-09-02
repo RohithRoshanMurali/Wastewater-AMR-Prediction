@@ -1,0 +1,2 @@
+target_name,definition,rare_prevalence_threshold,primary_scale,sensitivity_scale,reason,zero_richness_samples,mean,median,maximum,skewness,kurtosis
+rare_arg_richness,Number of rare ARGs detected per sample,0.05,raw_count,log1p,"The target is a directly interpretable count but is strongly right-skewed. Raw richness is retained as the primary target, while log1p richness will be evaluated as a sensitivity analysis.",2,28.064876957494405,15.0,309,3.1048462084700805,12.509574985422722

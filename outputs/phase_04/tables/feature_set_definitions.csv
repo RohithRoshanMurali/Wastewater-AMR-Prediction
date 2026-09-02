@@ -1,0 +1,5 @@
+feature_set,description,minimum_prevalence,inclusive_threshold,n_features,n_samples,target_name,contains_rare_ARGs
+ARG_nonrare_5pct,All non-rare ARGs with prevalence >5%,0.05,False,1019,447,rare_arg_richness,False
+ARG_10pct,ARGs detected in at least 10% of samples,0.1,True,764,447,rare_arg_richness,False
+ARG_20pct,ARGs detected in at least 20% of samples,0.2,True,564,447,rare_arg_richness,False
+ARG_50pct,ARGs detected in at least 50% of samples,0.5,True,367,447,rare_arg_richness,False

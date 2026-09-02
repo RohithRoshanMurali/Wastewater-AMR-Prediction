@@ -1,0 +1,86 @@
+{
+  "project": "Wastewater-AMR-Prediction",
+  "phase": "Phase 4",
+  "phase_name": "Machine Learning and Predictive Testing",
+  "dataset": {
+    "n_samples": 447,
+    "n_total_ARG_features": 3354,
+    "processed_ARG_matrix": "/content/drive/MyDrive/My_Projects/Repositories/Wastewater-AMR-Prediction/data/processed/wastewater_amr_processed.parquet",
+    "metadata": "/content/drive/MyDrive/My_Projects/Repositories/Wastewater-AMR-Prediction/data/processed/metadata.csv"
+  },
+  "target": {
+    "name": "rare_arg_richness",
+    "definition": "Number of rare ARGs detected per sample",
+    "rare_prevalence_threshold": 0.05,
+    "n_rare_ARGs": 2335,
+    "primary_scale": "raw_count",
+    "sensitivity_scale": "log1p",
+    "target_file": "/content/drive/MyDrive/My_Projects/Repositories/Wastewater-AMR-Prediction/outputs/phase_04/tables/target_rare_arg_richness.csv"
+  },
+  "predictors": {
+    "principle": "Exclude all target-derived rare ARGs from primary biological predictor sets.",
+    "n_leakage_safe_ARGs": 1019,
+    "feature_sets": {
+      "ARG_nonrare_5pct": {
+        "n_features": 1019,
+        "definition": "All non-rare ARGs with prevalence >5%",
+        "minimum_prevalence": 0.05,
+        "inclusive": false
+      },
+      "ARG_10pct": {
+        "n_features": 764,
+        "definition": "ARGs detected in at least 10% of samples",
+        "minimum_prevalence": 0.1,
+        "inclusive": true
+      },
+      "ARG_20pct": {
+        "n_features": 564,
+        "definition": "ARGs detected in at least 20% of samples",
+        "minimum_prevalence": 0.2,
+        "inclusive": true
+      },
+      "ARG_50pct": {
+        "n_features": 367,
+        "definition": "ARGs detected in at least 50% of samples",
+        "minimum_prevalence": 0.5,
+        "inclusive": true
+      }
+    },
+    "technical_variables": [
+      "total_reads",
+      "total_mapped_reads",
+      "mapping_fraction"
+    ],
+    "technical_file": "/content/drive/MyDrive/My_Projects/Repositories/Wastewater-AMR-Prediction/outputs/phase_04/tables/technical_variables.csv"
+  },
+  "validation": {
+    "primary_strategy": "leave_one_city_out",
+    "grouping_variable": "city_state",
+    "n_folds": 4,
+    "fold_assignment_file": "/content/drive/MyDrive/My_Projects/Repositories/Wastewater-AMR-Prediction/outputs/phase_04/validation/fold_assignments.csv",
+    "random_seed": 42,
+    "random_sample_split": false
+  },
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "R2",
+    "Spearman_rho"
+  ],
+  "planned_controls": [
+    "naive_mean_baseline",
+    "naive_median_baseline",
+    "technical_only",
+    "ARG_only",
+    "ARG_plus_technical",
+    "random_feature_control"
+  ],
+  "modeling_principle": "Compare biologically meaningful feature representations under identical validation folds rather than optimizing for an algorithm leaderboard.",
+  "reproducibility": {
+    "random_seed": 42,
+    "persistent_feature_lists": true,
+    "persistent_target": true,
+    "persistent_validation_folds": true,
+    "restart_safe": true
+  }
+}
