@@ -1,0 +1,51 @@
+overall_rank,ARG,mean_abs_SHAP,sd_abs_SHAP,mean_SHAP,top10_fold_count,top50_fold_count,Drug Class,Resistance Mechanism,annotation_status
+1,acrB,0.414683377353384,0.193616254774875,-0.0254250606537906,4,4,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,matched
+2,mdtC,0.0631714058320541,0.0546058938877151,-0.0220111731624942,4,4,aminocoumarin antibiotic,antibiotic efflux,matched
+3,dfrA1,0.0591818067562091,0.0299290795841637,0.0072914971100575,4,4,diaminopyrimidine antibiotic,antibiotic target replacement,matched
+4,QnrVC4,0.0413594879709102,0.0336081212634419,0.0044872097455678,2,3,fluoroquinolone antibiotic,antibiotic target protection,matched
+5,oqxB,0.0401656231433699,0.0345626879458823,0.0128240269427664,4,4,fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic,antibiotic efflux,matched
+6,MexJ,0.033457381277534,0.0287685222109978,0.000245827540859,2,3,macrolide antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics,antibiotic efflux,matched
+7,msbA,0.0277374515226609,0.0233844492595925,-0.0090640359228008,2,4,nitroimidazole antibiotic,antibiotic efflux,matched
+8,tet(G),0.0260267835296901,0.0211869863169065,0.0058396354275822,2,4,tetracycline antibiotic,antibiotic efflux,matched
+9,cpxA,0.0249687777558798,0.016614671432105,0.0014343634004226,1,4,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,matched
+10,adeJ,0.0240554457125246,0.027451969183611,-0.0039367669037882,2,4,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; penem,antibiotic efflux,matched
+11,acrD,0.0238077412256604,0.0292641512272242,-0.0058152904758507,1,2,aminoglycoside antibiotic,antibiotic efflux,matched
+12,RSA1-1,0.019354727356024,0.0221651873808779,0.0027809707606489,1,3,carbapenem; cephalosporin,antibiotic inactivation,matched
+13,sul4,0.0183185442356474,0.012159412068257,0.004966379620797,0,4,sulfonamide antibiotic,antibiotic target replacement,matched
+14,AAC(6')-Ib-Hangzhou,0.0180215037534485,0.0158808451891911,-0.0012513757209443,1,3,aminoglycoside antibiotic,antibiotic inactivation,matched
+15,APH(3')-VIa,0.0177476926103714,0.0204138171235025,-1.0013864426449998e-05,1,3,aminoglycoside antibiotic,antibiotic inactivation,matched
+16,MOX-13,0.0173034049918791,0.0226649435846816,0.0036056548185338,1,3,cephalosporin; cephamycin; penam,antibiotic inactivation,matched
+17,dfrA15b,0.0172903174877092,0.0152438823370913,0.0018202318181891,1,2,diaminopyrimidine antibiotic,antibiotic target replacement,matched
+18,dfrA14,0.0172566171746944,0.0105364200292139,0.0026517899735168,0,4,diaminopyrimidine antibiotic,antibiotic target replacement,matched
+19,oleC,0.0156171202892038,0.0216937475355198,0.0042331073759858,1,1,macrolide antibiotic,antibiotic efflux,matched
+20,RbpA,0.0142068549751836,0.017102693089986,6.597049511384461e-05,1,3,rifamycin antibiotic,antibiotic target protection,matched
+21,ArnT,0.0141345875163026,0.0220231569879908,-0.0003320061493843,1,3,peptide antibiotic,antibiotic target alteration,matched
+22,RanA,0.0129941778756563,0.0090884878740799,0.0005019093882003,0,4,aminoglycoside antibiotic,antibiotic efflux,matched
+23,tet(W),0.0127996291709991,0.0150462836537213,0.0015394879230948,0,1,tetracycline antibiotic,antibiotic target protection,matched
+24,tlrC,0.0120022401576358,0.0293684351529151,0.0003504669454378,0,1,macrolide antibiotic; lincosamide antibiotic,antibiotic target protection,matched
+25,OprN,0.0118081404591071,0.0143221335390181,-0.000364977826993,1,3,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,matched
+26,mexX,0.0115053555218828,0.014384367443498,-0.0027245070211051,0,3,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; cephamycin; penam; tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,matched
+27,MexE,0.0113069026662066,0.0152778527167352,0.0041683601700474,1,2,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,matched
+28,sul3,0.0111869732445211,0.0093152440412944,0.0017546728963235,0,2,sulfonamide antibiotic,antibiotic target replacement,matched
+29,aadA11,0.0110562504193764,0.0100480264638961,-0.0007064809162031,0,1,aminoglycoside antibiotic,antibiotic inactivation,matched
+30,TxR,0.0107604188908113,0.011628847210487,0.0001594129850378,1,3,tetracycline antibiotic,antibiotic efflux,matched
+31,OXA-823,0.0100636565304231,0.0103547228885494,-0.0009228169100738,0,3,cephalosporin; penam,antibiotic inactivation,matched
+32,putative nickel/cobalt transporter,0.0099960529606175,0.0093849981352469,0.0004460270620382,0,2,fluoroquinolone antibiotic; aminoglycoside antibiotic; isoniazid-like antibiotic,antibiotic efflux,matched
+33,OXA-923,0.0096176041085455,0.0103984714272483,-0.0016935891406138,0,2,carbapenem; penam,antibiotic inactivation,matched
+34,rpoB2,0.0088437466610063,0.0097575136864311,-0.0027339425622371,0,1,rifamycin antibiotic,antibiotic target alteration; antibiotic target replacement,matched
+35,aadA6,0.0086700855141535,0.0103146876925573,0.0029554657087222,0,3,aminoglycoside antibiotic,antibiotic inactivation,matched
+36,TriA,0.008143863112877,0.0088907934075069,-0.0011761344932579,0,1,disinfecting agents and antiseptics,antibiotic efflux,matched
+37,adeK,0.0079331985975801,0.0179191349945491,0.0006707467179159,0,2,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; penem,antibiotic efflux,matched
+38,PmrF,0.0079251251820756,0.0189005194606479,-0.0012903750916899,1,1,peptide antibiotic,antibiotic target alteration,matched
+39,OXA-15,0.007845888107151,0.0067228876841505,0.0005318242862941,0,1,cephalosporin; penam,antibiotic inactivation,matched
+40,PmpM,0.0077020774961742,0.0092698362290539,-0.0009784486289965,0,2,fluoroquinolone antibiotic; aminoglycoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,matched
+41,Enterobacter cloacae acrA,0.0076482168184511,0.0097283974594825,0.0011905855783424,0,1,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,matched
+42,OXA-732,0.0071259581335125,0.0058510514051696,-3.20663956579922e-06,0,2,penam,antibiotic inactivation,matched
+43,mphA,0.0070672024848712,0.0094214843706479,0.0015301449389493,0,1,macrolide antibiotic,antibiotic inactivation,matched
+44,aadA3,0.0070124743148565,0.0100772660143097,0.0011426246398908,0,1,aminoglycoside antibiotic,antibiotic inactivation,matched
+45,carA,0.0069180988610411,0.0118172246102424,-0.0002888721638205,0,1,macrolide antibiotic,antibiotic target protection,matched
+46,DES-1,0.0068914616368358,0.0068135347992721,-0.000769039741738,0,1,penam,antibiotic inactivation,matched
+47,QnrS2,0.0068894956719577,0.0058472434445494,0.0001061254731779,0,2,fluoroquinolone antibiotic,antibiotic target protection,matched
+48,GES-25,0.0068131000753261,0.0139670130932356,0.001951480678019,0,2,carbapenem; cephalosporin; penam,antibiotic inactivation,matched
+49,Erm(35),0.0064710988843081,0.0081871778900285,-0.0031408556240588,0,1,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic; streptogramin A antibiotic; streptogramin B antibiotic,antibiotic target alteration,matched
+50,tet(V),0.0064553083670081,0.0076886316539679,-0.000497577619631,0,3,tetracycline antibiotic,antibiotic efflux,matched

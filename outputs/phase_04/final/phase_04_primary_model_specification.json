@@ -1,0 +1,36 @@
+{
+    "project_phase": "Phase 4",
+    "primary_model": "HistGradientBoostingRegressor",
+    "target": "sample-level rare ARG richness",
+    "target_transformation": "log1p",
+    "prediction_back_transformation": "expm1",
+    "prediction_clipping": "minimum_zero",
+    "feature_set": "ARG_nonrare_5pct",
+    "feature_count": 1019,
+    "validation": "4-fold Leave-One-City-Out",
+    "validation_cities": [
+        "Chennai",
+        "Delhi",
+        "Kolkata",
+        "Mumbai"
+    ],
+    "fold_assignment": "outputs/phase_04/validation/fold_assignments.csv",
+    "hgb_parameters": {
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 1.0,
+        "random_state": 42
+    },
+    "primary_reporting": "mean \u00b1 SD across four held-out-city folds",
+    "secondary_reporting": "pooled out-of-fold metrics",
+    "sensitivity_model": "HistGradientBoostingRegressor on raw target",
+    "selection_basis": [
+        "lower MAE",
+        "lower RMSE",
+        "higher R2",
+        "higher Spearman correlation",
+        "lower cross-city R2 variability"
+    ],
+    "status": "FROZEN"
+}

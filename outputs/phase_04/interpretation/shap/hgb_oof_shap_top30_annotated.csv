@@ -1,0 +1,31 @@
+overall_rank,feature,mean_abs_SHAP,sd_abs_SHAP,mean_SHAP,top50_fold_count,top100_fold_count,ARO Term,Drug Class,Resistance Mechanism
+1,acrB,5.119590891497484,1.266129803429709,1.0110097586593332,4,4,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux
+2,mdtC,3.236698738123561,1.0650565263522822,0.2659910877203111,4,4,mdtC,aminocoumarin antibiotic,antibiotic efflux
+3,msbA,3.019045146444135,2.293309935946499,-1.4812823620108515,4,4,msbA,nitroimidazole antibiotic,antibiotic efflux
+4,Klebsiella pneumoniae acrA,1.8110004961105328,1.2624421898956388,0.3287363411266126,3,3,Klebsiella pneumoniae acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux
+5,PmrF,1.4895995506675654,1.336855678132103,0.2397921541892739,3,4,PmrF,peptide antibiotic,antibiotic target alteration
+6,oqxB,1.4327154720409128,0.8069041561473331,0.0384787219711788,4,4,oqxB,fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic,antibiotic efflux
+7,MOX-13,1.0072246247663887,1.1054175264801371,0.3949860956824683,4,4,MOX-13,cephalosporin; cephamycin; penam,antibiotic inactivation
+8,acrD,0.9672935611103,1.3846087467021315,-0.5042944115836316,3,3,acrD,aminoglycoside antibiotic,antibiotic efflux
+9,adeK,0.8606016637255711,0.6609788487330424,-0.0079624568790026,3,4,adeK,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; penem,antibiotic efflux
+10,adeJ,0.770715767039686,0.2742315668175991,-0.0452816231178898,4,4,adeJ,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; penem,antibiotic efflux
+11,RSA1-1,0.7639586535997469,0.6676124635806429,0.4802446508719132,3,3,RSA1-1,carbapenem; cephalosporin,antibiotic inactivation
+12,ArnT,0.7610428574513032,0.6948917503760373,0.2185156286932623,3,4,ArnT,peptide antibiotic,antibiotic target alteration
+13,APH(3')-VIa,0.7449852442378461,1.099100691322003,0.3664878060684984,2,2,APH(3')-VIa,aminoglycoside antibiotic,antibiotic inactivation
+14,ParR,0.5828284626180174,0.4844982855681387,0.0530424110762497,3,3,ParR,macrolide antibiotic; fluoroquinolone antibiotic; monobactam; aminoglycoside antibiotic; carbapenem; cephalosporin; cephamycin; penam; tetracycline antibiotic; phenicol antibiotic; penem; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic
+15,MexJ,0.5339735162132366,0.4136882136513379,0.1315296965806363,3,4,MexJ,macrolide antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics,antibiotic efflux
+16,dfrA1,0.526375315039155,0.5432919846450673,0.3697213621232156,2,4,dfrA1,diaminopyrimidine antibiotic,antibiotic target replacement
+17,OXA-923,0.4912610503639871,0.3314014531111318,-0.0355107534460022,3,3,OXA-923,carbapenem; penam,antibiotic inactivation
+18,Klebsiella pneumoniae KpnG,0.4573116122457478,0.4405371890725686,-0.0351671787546805,3,4,Klebsiella pneumoniae KpnG,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penam; peptide antibiotic; penem,antibiotic efflux
+19,dfrA3,0.4356180404154032,0.3154880383648364,0.100119573673627,3,3,dfrA3,diaminopyrimidine antibiotic,antibiotic target replacement
+20,OXA-726,0.4324202202262237,0.4379059801756887,0.0973077731702535,2,2,OXA-726,penam,antibiotic inactivation
+21,AQU-2,0.4295011080127817,0.3829636449343463,-0.3706372797864621,2,3,AQU-2,cephalosporin,antibiotic inactivation
+22,aadA12,0.404739729845883,0.4428326821064928,-0.0336083846706374,2,3,aadA12,aminoglycoside antibiotic,antibiotic inactivation
+23,H-NS,0.3835703511881779,0.561097303558883,-0.2256801315389187,2,2,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; cephamycin; penam; tetracycline antibiotic,antibiotic efflux
+24,CMY-12,0.3712612824879103,0.2736968693993469,-0.0599422843311736,3,3,CMY-12,cephamycin,antibiotic inactivation
+25,adeF,0.3669950841429872,0.5825745247419029,0.0566916500429982,2,2,adeF,fluoroquinolone antibiotic; tetracycline antibiotic,antibiotic efflux
+26,DHA-15,0.3667254087720243,0.4728901226682711,0.0281761368946329,2,2,DHA-15,cephalosporin; cephamycin,antibiotic inactivation
+27,QnrVC4,0.325640976502242,0.2357789839593033,0.0168898667763599,3,3,QnrVC4,fluoroquinolone antibiotic,antibiotic target protection
+28,FosA6,0.3227838256691885,0.6362938294165408,-0.2581730457962343,1,1,FosA6,phosphonic acid antibiotic,antibiotic inactivation
+29,TxR,0.320295906283903,0.1849211988435789,0.0398091583365928,3,3,TxR,tetracycline antibiotic,antibiotic efflux
+30,OXA-484,0.3175808991001883,0.3227950288455615,-0.0166940832348647,2,2,OXA-484,carbapenem; penam,antibiotic inactivation

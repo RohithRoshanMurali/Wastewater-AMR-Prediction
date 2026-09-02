@@ -1,0 +1,7 @@
+Resistance Mechanism,feature_count,percentage_of_annotated_top50
+antibiotic efflux,21,42.0
+antibiotic inactivation,14,28.000000000000004
+antibiotic target protection,6,12.0
+antibiotic target replacement,5,10.0
+antibiotic target alteration,3,6.0
+antibiotic target alteration; antibiotic target replacement,1,2.0

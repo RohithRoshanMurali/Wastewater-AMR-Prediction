@@ -1,0 +1,2 @@
+model,feature_set,validation,train_period,test_period,n_train,n_test,MAE,RMSE,R2,Spearman,Spearman_p
+HGB,ARG_nonrare_5pct,forward_temporal_2024,2022-03_to_2023-12,2024-01_to_2024-03,405,42,9.71783792501069,14.42292769293509,0.7073757449462171,0.8331780840765645,7.623704672781898e-12

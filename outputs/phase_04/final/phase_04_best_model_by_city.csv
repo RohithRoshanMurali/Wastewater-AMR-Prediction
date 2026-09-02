@@ -1,0 +1,5 @@
+held_out_city,best_MAE_model,best_RMSE_model,best_R2_model,best_Spearman_model
+Chennai,HistGradientBoosting,Random Forest,Random Forest,HistGradientBoosting
+Delhi,HistGradientBoosting,Ridge,Ridge,Random Forest
+Kolkata,HistGradientBoosting,Random Forest,Random Forest,HistGradientBoosting
+Mumbai,HistGradientBoosting,Ridge,Ridge,Random Forest

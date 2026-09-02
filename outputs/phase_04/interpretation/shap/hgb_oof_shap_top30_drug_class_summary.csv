@@ -1,0 +1,24 @@
+Drug Class,feature_count
+aminoglycoside antibiotic,3
+peptide antibiotic,2
+fluoroquinolone antibiotic; cephalosporin; glycylcycline; penam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,2
+diaminopyrimidine antibiotic,2
+carbapenem; penam,2
+macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; penem,2
+nitroimidazole antibiotic,1
+cephalosporin; cephamycin; penam,1
+fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic,1
+aminocoumarin antibiotic,1
+carbapenem; cephalosporin,1
+macrolide antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics,1
+macrolide antibiotic; fluoroquinolone antibiotic; monobactam; aminoglycoside antibiotic; carbapenem; cephalosporin; cephamycin; penam; tetracycline antibiotic; phenicol antibiotic; penem; disinfecting agents and antiseptics,1
+macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penam; peptide antibiotic; penem,1
+penam,1
+cephalosporin,1
+macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; cephamycin; penam; tetracycline antibiotic,1
+cephamycin,1
+fluoroquinolone antibiotic; tetracycline antibiotic,1
+cephalosporin; cephamycin,1
+fluoroquinolone antibiotic,1
+phosphonic acid antibiotic,1
+tetracycline antibiotic,1

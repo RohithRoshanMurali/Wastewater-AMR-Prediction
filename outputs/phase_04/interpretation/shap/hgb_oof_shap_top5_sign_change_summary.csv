@@ -1,0 +1,6 @@
+feature,n_abundance_bins,n_mean_SHAP_sign_changes,lowest_bin_mean_SHAP,highest_bin_mean_SHAP
+acrB,5,0,-0.70496,-0.52468
+mdtC,5,3,0.03762,-0.19536
+msbA,4,1,-0.94809,0.95891
+Klebsiella pneumoniae acrA,2,0,-0.50748,-0.0081
+oqxB,5,1,-0.00553,0.29638

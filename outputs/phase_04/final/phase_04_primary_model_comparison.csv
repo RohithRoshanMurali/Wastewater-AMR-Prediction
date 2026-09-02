@@ -1,0 +1,6 @@
+model,configuration,MAE_mean,MAE_sd,RMSE_mean,RMSE_sd,R2_mean,R2_sd,Spearman_mean,Spearman_sd
+Mean baseline,Constant mean prediction,27.15284,7.08523,38.1932,17.08234,-0.67545,0.71851,,
+Median baseline,Constant median prediction,25.05866,14.11809,38.37904,22.45778,-0.43958,0.5197,,
+Ridge,"ARG-only, 1,019 features",15.43794,5.78113,22.34632,6.93275,0.32684,0.40205,0.65449,0.20364
+Random Forest,"ARG-only, RF_flexible",14.36855,7.14519,23.191,12.28267,0.45764,0.03749,0.71723,0.11384
+HistGradientBoosting,"ARG-only, 1,019 features",13.11218,5.63097,21.56927,8.1187,0.4407,0.25792,0.73029,0.10853
