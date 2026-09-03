@@ -1,0 +1,4 @@
+error_metric,technical_variable,n,spearman_rho,p_value
+absolute_error,total_reads,447,0.08261152182605368,0.08103772245222927
+absolute_error,total_mapped_reads,447,0.3053323136519784,4.237442614897391e-11
+absolute_error,mapping_fraction,447,0.4415249377657584,9.438643685072491e-23

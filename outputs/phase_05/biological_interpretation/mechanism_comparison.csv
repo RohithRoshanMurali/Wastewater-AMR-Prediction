@@ -1,0 +1,7 @@
+Resistance_Mechanism,all_predictor_n,top50_n,all_predictor_pct,top50_pct,representation_ratio
+antibiotic efflux,205,21.0,20.11776251226693,42.0,2.087707317073171
+antibiotic inactivation,623,14.0,61.13837095191364,28.000000000000004,0.4579775280898877
+antibiotic target protection,62,6.0,6.084396467124632,12.0,1.972258064516129
+antibiotic target replacement,34,6.0,3.3366045142296366,12.0,3.5964705882352943
+antibiotic target alteration,96,4.0,9.421000981354268,8.0,0.8491666666666667
+reduced permeability to antibiotic,9,0.0,0.8832188420019628,0.0,0.0

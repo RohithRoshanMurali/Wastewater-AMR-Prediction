@@ -1,0 +1,2 @@
+error_metric,biological_variable,n,spearman_rho,p_value
+absolute_error,rare_arg_richness,447,0.5164564670976823,7.645937169829971e-32

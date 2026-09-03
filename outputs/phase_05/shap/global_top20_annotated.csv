@@ -1,0 +1,21 @@
+rank,ARG,mean_abs_shap,AMR_Gene_Family,Drug_Class,Resistance_Mechanism
+1,acrB,0.414683377353384,resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux
+2,mdtC,0.0631714058320541,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminocoumarin antibiotic,antibiotic efflux
+3,dfrA1,0.0591818067562091,trimethoprim resistant dihydrofolate reductase dfr,diaminopyrimidine antibiotic,antibiotic target replacement
+4,QnrVC4,0.0413594879709102,quinolone resistance protein (qnr),fluoroquinolone antibiotic,antibiotic target protection
+5,oqxB,0.0401656231433699,resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic,antibiotic efflux
+6,MexJ,0.033457381277534,resistance-nodulation-cell division (RND) antibiotic efflux pump,macrolide antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics,antibiotic efflux
+7,msbA,0.0277374515226609,ATP-binding cassette (ABC) antibiotic efflux pump,nitroimidazole antibiotic,antibiotic efflux
+8,tet(G),0.0260267835296901,major facilitator superfamily (MFS) antibiotic efflux pump,tetracycline antibiotic,antibiotic efflux
+9,cpxA,0.0249687777558798,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux
+10,adeJ,0.0240554457125246,resistance-nodulation-cell division (RND) antibiotic efflux pump,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; penem,antibiotic efflux
+11,acrD,0.0238077412256604,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic,antibiotic efflux
+12,RSA1-1,0.019354727356024,RSA beta-lactamase,carbapenem; cephalosporin,antibiotic inactivation
+13,sul4,0.0183185442356474,sulfonamide resistant sul,sulfonamide antibiotic,antibiotic target replacement
+14,AAC(6')-Ib-Hangzhou,0.0180215037534485,AAC(6'),aminoglycoside antibiotic,antibiotic inactivation
+15,APH(3')-VIa,0.0177476926103714,APH(3'),aminoglycoside antibiotic,antibiotic inactivation
+16,MOX-13,0.0173034049918791,MOX beta-lactamase,cephalosporin; cephamycin; penam,antibiotic inactivation
+17,dfrA15b,0.0172903174877092,trimethoprim resistant dihydrofolate reductase dfr,diaminopyrimidine antibiotic,antibiotic target replacement
+18,dfrA14,0.0172566171746944,trimethoprim resistant dihydrofolate reductase dfr,diaminopyrimidine antibiotic,antibiotic target replacement
+19,oleC,0.0156171202892038,ATP-binding cassette (ABC) antibiotic efflux pump,macrolide antibiotic,antibiotic efflux
+20,RbpA,0.0142068549751836,RbpA bacterial RNA polymerase-binding protein,rifamycin antibiotic,antibiotic target protection
